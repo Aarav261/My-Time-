@@ -12,3 +12,4 @@
 /Users/yogeshverma/Documents/T2 Codes/MyTime /MyTime /obj/Debug/net9.0/MyTime.pdb
 /Users/yogeshverma/Documents/T2 Codes/MyTime /MyTime /obj/Debug/net9.0/MyTime.genruntimeconfig.cache
 /Users/yogeshverma/Documents/T2 Codes/MyTime /MyTime /obj/Debug/net9.0/ref/MyTime.dll
+/Users/yogeshverma/Documents/T2 Codes/MyTime /MyTime /obj/Debug/net9.0/MyTime.sourcelink.json
